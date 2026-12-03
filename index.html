@@ -300,7 +300,7 @@
           et partage les données personnelles lorsque tu utilises l'application
           mobile Edelpass.
         </p>
-        <p class="updated">Dernière mise à jour : 18 octobre 2026</p>
+        <p class="updated">Dernière mise à jour : 3 décembre 2026</p>
       </header>
 
       <nav aria-label="Sommaire">
@@ -391,6 +391,25 @@
             par exemple l'activation des notifications.
           </p>
 
+          <h3>Visites passées déclarées</h3>
+          <p>
+            Tu peux ajouter à ton passeport des cabanes visitées auparavant.
+            Edelpass enregistre les cabanes sélectionnées et la date de la
+            déclaration dans Firebase. Cet import facultatif est disponible
+            une fois par compte. Il ne demande ni position GPS ni date de
+            passage et ne compte pas dans les classements des tampons GPS.
+          </p>
+
+          <h3>Profil privé et classements</h3>
+          <p>
+            Les données de profil, les visites et les souvenirs sont accessibles
+            depuis ton compte. Les accès administratifs sont limités aux
+            interventions nécessaires au fonctionnement du service.
+            Les classements affichent le rang, le score et le pseudo.
+            En mode privé, une mention anonyme remplace le pseudo. Aucun
+            identifiant de compte n’est publié dans les classements.
+          </p>
+
           <h3>Données de localisation GPS</h3>
           <p>
             Edelpass demande l'accès à ta position GPS précise pour vérifier ta
@@ -403,7 +422,10 @@
           <p>
             La localisation sert à calculer une distance avec les cabanes. Elle
             n'est pas partagée avec d'autres utilisateurs et Edelpass ne conserve
-            pas d'historique continu de tes déplacements.
+            pas d'historique continu de tes déplacements. Le relevé utilisé
+            ponctuellement par le radar est traité sur ton appareil et n’est
+            pas transmis à Firebase. Tu peux désactiver le radar dans
+            l’application ou retirer l’autorisation dans les réglages Android.
           </p>
 
           <p>
@@ -550,7 +572,8 @@
           </p>
           <p>
             Lorsqu'un compte est supprimé, le compte Firebase Authentication et
-            le document utilisateur associé sont supprimés. Les messages,
+            le profil, les visites déclarées, les distinctions et la réservation
+            du pseudo sont supprimés. Les messages,
             demandes de contact et suggestions liés au compte sont anonymisés
             lorsque cela est nécessaire. Les contributions publiques utiles à la
             communauté, par exemple certaines suggestions concernant les cabanes,
